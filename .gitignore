@@ -1,4 +1,4 @@
-# Python / uv の実行環境 (uv sync で再作成できる)
+# Python / uv の実行環境
 .venv/
 __pycache__/
 *.pyc
@@ -9,10 +9,10 @@ models/*.pt
 # 実行時に自動生成される音声キャッシュ
 assets/
 
-# 動画 (別途 YouTube に限定公開でアップロードする)
+# 動画
 videos/
 
-# レポート (PDF で別途提出する)
+# レポート
 report*.md
 *.pdf
 
@@ -25,5 +25,5 @@ HANDOFF.md
 # 作業用のメモ
 確認メモ.txt
 
-# レポートの図 (レポートと同じく公開しない)
+# レポートの図
 report_figures/
