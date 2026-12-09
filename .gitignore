@@ -1,0 +1,29 @@
+# Python / uv の実行環境 (uv sync で再作成できる)
+.venv/
+__pycache__/
+*.pyc
+
+# YOLO の学習済みモデル (初回実行時に Ultralytics の公式配布元から自動ダウンロードされる)
+models/*.pt
+
+# 実行時に自動生成される音声キャッシュ
+assets/
+
+# 動画 (別途 YouTube に限定公開でアップロードする)
+videos/
+
+# レポート (PDF で別途提出する)
+report*.md
+*.pdf
+
+# 参照用の資料
+kougi/
+
+# 引き継ぎ用メモ
+HANDOFF.md
+
+# 作業用のメモ
+確認メモ.txt
+
+# レポートの図 (レポートと同じく公開しない)
+report_figures/

@@ -1,0 +1,28 @@
+[project]
+name = "alarmbot-sim"
+version = "0.1.0"
+description = "アラームボット ＆ ニワトリタレット: MuJoCo と YOLO による接近検知・警告ロボットのシミュレーション"
+requires-python = ">=3.12,<3.13"
+license = "AGPL-3.0-or-later"
+dependencies = [
+    "mujoco>=3.2",
+    "numpy",
+    "opencv-python",
+    "ultralytics>=8.3",
+    "torch",
+    "torchvision",
+    "imageio-ffmpeg",
+    "pillow",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
